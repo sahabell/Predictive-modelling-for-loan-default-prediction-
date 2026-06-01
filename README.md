@@ -1,1 +1,1 @@
-The project encompasses various ML techniques to predict default of loan.
+This project aims to build different machine learning models to model credit risk, by classifing borrowers and predict whether they will pay off their loan on time or not, as a binary classification problem. The data consists on approved loans data from 2007 to 2011 from Lending Club (https://www.lendingclub.com/), a marketplace for personal loans that matches borrowers who are seeking a loan with investors looking to lend money and make a return.
